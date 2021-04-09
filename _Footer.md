@@ -1,1 +1,0 @@
-<h1>Designed and implemented by Shashan Kaushik Parekh</h1>
